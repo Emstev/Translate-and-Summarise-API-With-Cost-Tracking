@@ -82,7 +82,9 @@ Three teams asked for AI help, and each wanted to wire up Amazon Bedrock separat
 | `/translate` | Missing `target_language` | ✅ **400** with a clear error |
 | `/summarise` | Invalid `style` | ✅ **400** with a clear error |
 
+
 ![call_api.py results and cost table](costtable.png)
+
 
 ### Cost per 1,000 requests (measured, 20 calls per endpoint)
 
@@ -96,7 +98,7 @@ Three teams asked for AI help, and each wanted to wire up Amazon Bedrock separat
 ### Alarm test
 A burst of calls produced **10,630 tokens in 5 minutes** (threshold 5,000). The alarm moved **OK → ALARM** and an **SNS email** arrived within minutes.
 
-![Token-spike alarm](docs/screenshots/03-alarm.png)
+![Token-spike alarm](cloudwatch.png)
 
 ---
 
