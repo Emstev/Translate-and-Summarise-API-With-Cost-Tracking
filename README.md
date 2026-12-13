@@ -4,7 +4,7 @@
 
 Built on **Amazon API Gateway (IAM auth)**, **AWS Lambda**, **Amazon Bedrock application inference profiles** with **Amazon Nova Lite**, **model invocation logging**, a **CloudWatch dashboard and token-spike alarm**, **AWS Budgets** with **cost allocation tags**, a staff web page (**Brightwell Text Desk**), and one **AWS CloudFormation** template that rebuilds everything.
 
-> A [Cloudboosta](https://cloudboosta.co.uk) hands-on lab, built as a production-style portfolio project. Region: **eu-west-2 (London)**.
+> A [Cloudboosta]([https://cloudboosta.co.uk](https://learn.cloudboosta.com) hands-on lab, built as a production-style portfolio project. Region: **eu-west-2 (London)**.
 
 ![Brightwell Text Desk](textdesk.png)
 
